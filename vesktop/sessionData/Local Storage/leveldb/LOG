@@ -1,0 +1,6 @@
+2025/11/24-14:32:05.607 83c Reusing MANIFEST /home/aki/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
+2025/11/24-14:32:05.615 83c Recovering log #21
+2025/11/24-14:32:05.615 83c Reusing old log /home/aki/.config/vesktop/sessionData/Local Storage/leveldb/000021.log 
+2025/11/24-14:58:20.002 83b Level-0 table #25: started
+2025/11/24-14:58:20.004 83b Level-0 table #25: 38624 bytes OK
+2025/11/24-14:58:20.004 83b Delete type=0 #21
